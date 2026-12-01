@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta http-equiv="Content-Security-Policy"
+        content="default-src 'self'; script-src 'self'; style-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'">
+  <title>Campus Feedback</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="card">
+    <h1>Campus Feedback</h1>
+    <p class="sub">Tell us how we can improve campus life.</p>
+
+    <form id="feedbackForm" novalidate>
+      <label for="name">Name</label>
+      <input type="text" id="name" name="name" maxlength="50" autocomplete="name">
+
+      <label for="email">Email</label>
+      <input type="email" id="email" name="email" maxlength="100" autocomplete="email">
+
+      <label for="feedback">Feedback <span class="hint">(10–500 characters)</span></label>
+      <textarea id="feedback" name="feedback" rows="5" maxlength="500"></textarea>
+      <div class="counter"><span id="count">0</span>/500</div>
+
+      <button type="submit">Submit</button>
+    </form>
+
+    <div id="message" class="message" role="status" aria-live="polite"></div>
+
+    <section id="submitted" class="submitted" hidden>
+      <h2>Submitted feedback</h2>
+      <ul id="feedbackList"></ul>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>

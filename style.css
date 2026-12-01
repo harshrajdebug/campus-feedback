@@ -1,0 +1,25 @@
+* { box-sizing: border-box; }
+body {
+  margin: 0; min-height: 100vh; display: flex; align-items: flex-start; justify-content: center;
+  padding: 40px 16px; font-family: "Segoe UI", system-ui, sans-serif;
+  background: linear-gradient(135deg, #1e3a5f, #2f6690); color: #1f2933;
+}
+.card { width: 100%; max-width: 520px; background: #fff; border-radius: 12px; padding: 28px 32px; box-shadow: 0 10px 30px rgba(0,0,0,.25); }
+h1 { margin: 0 0 4px; color: #1e3a5f; }
+.sub { margin: 0 0 20px; color: #52606d; }
+label { display: block; font-weight: 600; margin: 14px 0 6px; }
+.hint { font-weight: 400; color: #7b8794; font-size: .85em; }
+input, textarea { width: 100%; padding: 10px 12px; border: 1px solid #cbd2d9; border-radius: 6px; font: inherit; }
+input:focus, textarea:focus { outline: 2px solid #2f6690; border-color: transparent; }
+textarea { resize: vertical; }
+.counter { text-align: right; font-size: .8em; color: #7b8794; margin-top: 4px; }
+button { margin-top: 18px; width: 100%; padding: 12px; border: 0; border-radius: 6px; background: #2f6690; color: #fff; font-size: 1rem; font-weight: 600; cursor: pointer; }
+button:hover { background: #1e3a5f; }
+.message { margin-top: 16px; }
+.message p { margin: 0; }
+.message.error { padding: 12px 14px; border-radius: 6px; background: #fde8e8; color: #9b1c1c; border: 1px solid #f8b4b4; }
+.message.success { padding: 12px 14px; border-radius: 6px; background: #def7ec; color: #03543f; border: 1px solid #84e1bc; }
+.submitted { margin-top: 22px; border-top: 1px solid #e4e7eb; padding-top: 12px; }
+.submitted h2 { font-size: 1.05rem; margin: 0 0 8px; color: #1e3a5f; }
+.submitted ul { list-style: none; padding: 0; margin: 0; }
+.submitted li { background: #f5f7fa; border-radius: 6px; padding: 10px 12px; margin-bottom: 8px; word-break: break-word; font-family: inherit; }
